@@ -1,29 +1,29 @@
-# 📮 Next post — Hellblazer #8
+# 📮 Next post — Hellblazer #9
 
-**298 days to go.**  Save the image, copy the caption, post to Instagram.
+**297 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Nine Inch Nails — Wish  _(add it in Instagram when you post)_
+🎵 **Suggested track:** PJ Harvey — The Words That Maketh Murder  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-008.jpg)
+![Post card](public/posts/hb-009.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 298 DAYS — Hellblazer #8
+☠️ T-MINUS 297 DAYS — Hellblazer #9
 ★★★★☆  4/5
 
-Zed purification... John broken and confined...unless he can strike a deal with the demon Nergal?
+His broken bones healed through demon blood but his mind shot to hell, John tries to pull himself together... TBC in Swamp Thing #76
 
 ✍️ Writer: Jamie Delano
 🖼️ Cover: Dave McKean
 
-🔥 Friends burned: +0 (total 3)
-🚬 Cigs: +1 (total 66)
+🔥 Friends burned: +1 (total 4)
+🚬 Cigs: +6 (total 72)
 
-📖 Issue 8/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 9/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 8 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 9 to **Posted** in your tracker; the next Ready issue then appears here._
