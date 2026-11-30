@@ -1,29 +1,29 @@
-# 📮 Next post — Hellblazer #9
+# 📮 Next post — Hellblazer #10
 
-**297 days to go.**  Save the image, copy the caption, post to Instagram.
+**296 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** PJ Harvey — The Words That Maketh Murder  _(add it in Instagram when you post)_
+🎵 **Suggested track:** Justice — Genesis  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-009.jpg)
+![Post card](public/posts/hb-010.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 297 DAYS — Hellblazer #9
-★★★★☆  4/5
+☠️ T-MINUS 296 DAYS — Hellblazer #10
+★★★½☆  3.5/5
 
-His broken bones healed through demon blood but his mind shot to hell, John tries to pull himself together... TBC in Swamp Thing #76
+Sex & Death! Nor alive, nor dead, John navigates the Ethereal Realm after his latest encounter with Swamp Thing & Abby, whilst trying to say out of reach from Nergal.
 
 ✍️ Writer: Jamie Delano
 🖼️ Cover: Dave McKean
 
-🔥 Friends burned: +1 (total 4)
-🚬 Cigs: +6 (total 72)
+🔥 Friends burned: +2 (total 6)
+🚬 Cigs: +1 (total 73)
 
-📖 Issue 9/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 10/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 9 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 10 to **Posted** in your tracker; the next Ready issue then appears here._
