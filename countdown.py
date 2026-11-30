@@ -87,6 +87,8 @@ HEADER_MAP = {
     "friends burned": "friends", "cigs": "cigs", "arc / title": "arc",
     "photo": "photo", "extra tags": "extra_tags",
     "writer": "writer", "artist": "artist", "cover artist": "cover_artist", "story arc": "story_arc",
+    "penciller": "penciller", "penciler": "penciller", "pencils": "penciller", "pencil": "penciller",
+    "inker": "inker", "inks": "inker", "ink": "inker",
 }
 
 CLZ_FILE = ROOT / "data" / "clz.csv"   # creators + story arc exported from CLZ (fallback if the tracker has none)
@@ -182,6 +184,8 @@ def load_rows(source: str) -> list[dict]:
             "extra_tags": rec.get("extra_tags", ""),
             "writer": rec.get("writer", ""),
             "artist": rec.get("artist", ""),
+            "penciller": rec.get("penciller", ""),
+            "inker": rec.get("inker", ""),
             "cover_artist": rec.get("cover_artist", ""),
             "story_arc": rec.get("story_arc", ""),
         })
@@ -530,14 +534,16 @@ def stars_text(score) -> str:
 
 
 def credits_lines(row: dict) -> list[str]:
-    out = []
-    if row["writer"]:
-        out.append(f"✍️ Writer: {row['writer']}")
-    if row["artist"]:
-        out.append(f"🎨 Art: {row['artist']}")
-    if row["cover_artist"]:
-        out.append(f"🖼️ Cover: {row['cover_artist']}")
-    return out
+    # Always show the full credits block so blanks are obvious to fill in by
+    # hand before posting. Pencils falls back to a combined "Artist" credit.
+    pencils = row.get("penciller") or row.get("artist") or ""
+    inks = row.get("inker") or ""
+    return [
+        f"✍️ Writer: {row['writer']}".rstrip(),
+        f"✏️ Pencils: {pencils}".rstrip(),
+        f"✒️ Inks: {inks}".rstrip(),
+        f"🖼️ Cover: {row['cover_artist']}".rstrip(),
+    ]
 
 
 def build_caption(row: dict, cfg: dict, ctx: dict) -> str:
