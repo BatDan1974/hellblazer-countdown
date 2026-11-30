@@ -12,7 +12,7 @@
 ☠️ T-MINUS 296 DAYS — Hellblazer #10
 ★★★½☆  3.5/5
 
-Sex & Death! Nor alive, nor dead, John navigates the Ethereal Realm after his latest encounter with Swamp Thing & Abby, whilst trying to say out of reach from Nergal.
+Sex & Death! Nor alive, nor dead, John navigates the Ethereal Realm after his latest encounter with Swamp Thing & Abby, whilst trying to stay out of reach from Nergal.
 
 ✍️ Writer: Jamie Delano
 🖼️ Cover: Dave McKean
