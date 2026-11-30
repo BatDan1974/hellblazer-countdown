@@ -412,6 +412,22 @@ def countdown_ctx(cfg: dict, today: date) -> dict:
     return {"days": (anniv - today).days, "anniv": anniv, "today": today}
 
 
+MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
+# vol 1 #1 is cover-dated Jan 1988 and ran monthly; add entries here only for
+# any issues that broke that cadence (e.g. a skipped or double-up month).
+COVER_DATE_OVERRIDES: dict[int, str] = {}
+
+
+def cover_date(issue: int) -> str:
+    """Cover month/year derived from #1 = Jan 1988, one month per issue."""
+    if issue in COVER_DATE_OVERRIDES:
+        return COVER_DATE_OVERRIDES[issue]
+    if issue < 1:
+        return ""
+    idx = issue - 1  # months since Jan 1988
+    return f"{MONTHS[idx % 12]} {1988 + idx // 12}"
+
+
 def render_post(row: dict, cfg: dict, ctx: dict, out_path: Path, photo: Image.Image | None = None) -> Path:
     img = make_gradient_bg()
     d = ImageDraw.Draw(img)
@@ -451,7 +467,10 @@ def render_post(row: dict, cfg: dict, ctx: dict, out_path: Path, photo: Image.Im
     sub = f"OF {total}  ·  {left} TO GO" if left > 0 else f"OF {total}  ·  THE FINAL ISSUE"
     d.text((rx, 668), sub, font=font(MED, 28), fill=MUTED, anchor="ls")
 
-    y = 702
+    cd = cover_date(row["issue"])
+    if cd:
+        draw_tracked(d, rx, 706, cd, font(SEMI, 30), BLUE, 5)
+    y = 712 if cd else 702
     if row["arc"]:
         f_arc, arc_lines, arc_size = fit_text(row["arc"], BOLD, W - 60 - rx, 82, [36, 32, 28], 1.2)
         for ln in arc_lines:
