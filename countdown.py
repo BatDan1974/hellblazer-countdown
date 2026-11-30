@@ -120,6 +120,9 @@ def load_clz() -> dict[int, dict]:
                     "artist": (rec.get("Artist") or "").strip(),
                     "cover_artist": (rec.get("Cover artist") or "").strip(),
                     "story_arc": (rec.get("Story arc") or "").strip(),
+                    "penciller": (rec.get("Penciller") or "").strip(),
+                    "inker": (rec.get("Inker") or "").strip(),
+                    "colorist": (rec.get("Colorist") or "").strip(),
                 }
     return out
 
@@ -186,6 +189,7 @@ def load_rows(source: str) -> list[dict]:
             "artist": rec.get("artist", ""),
             "penciller": rec.get("penciller", ""),
             "inker": rec.get("inker", ""),
+            "colorist": rec.get("colorist", ""),
             "cover_artist": rec.get("cover_artist", ""),
             "story_arc": rec.get("story_arc", ""),
         })
@@ -193,7 +197,7 @@ def load_rows(source: str) -> list[dict]:
     clz = load_clz()
     music = load_music()
     for r in rows:  # tracker values win; CLZ fills the gaps; your own "Arc / title" beats CLZ's story arc
-        for k in ("writer", "artist", "cover_artist", "story_arc"):
+        for k in ("writer", "artist", "cover_artist", "story_arc", "penciller", "inker", "colorist"):
             r[k] = r[k] or clz.get(r["issue"], {}).get(k, "")
         r["arc"] = r["arc"] or r["story_arc"]
         r["music"] = music.get(r["issue"], "")
@@ -535,13 +539,15 @@ def stars_text(score) -> str:
 
 def credits_lines(row: dict) -> list[str]:
     # Always show the full credits block so blanks are obvious to fill in by
-    # hand before posting. Pencils falls back to a combined "Artist" credit.
-    pencils = row.get("penciller") or row.get("artist") or ""
-    inks = row.get("inker") or ""
+    # hand before posting. Penciller/Inker fall back to a combined "Artist"
+    # credit (one person on full art).
+    penciller = row.get("penciller") or row.get("artist") or ""
+    inker = row.get("inker") or row.get("artist") or ""
     return [
         f"✍️ Writer: {row['writer']}".rstrip(),
-        f"✏️ Pencils: {pencils}".rstrip(),
-        f"✒️ Inks: {inks}".rstrip(),
+        f"✏️ Penciller: {penciller}".rstrip(),
+        f"✒️ Inker: {inker}".rstrip(),
+        f"🎨 Colours: {row.get('colorist', '')}".rstrip(),
         f"🖼️ Cover: {row['cover_artist']}".rstrip(),
     ]
 
