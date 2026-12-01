@@ -1,6 +1,6 @@
 # 📮 Next post — Hellblazer #10
 
-**296 days to go.**  Save the image, copy the caption, post to Instagram.
+**295 days to go.**  Save the image, copy the caption, post to Instagram.
 
 🎵 **Suggested track:** Justice — Genesis  _(add it in Instagram when you post)_
 
@@ -9,12 +9,15 @@
 ### Caption
 
 ```
-☠️ T-MINUS 296 DAYS — Hellblazer #10
+☠️ T-MINUS 295 DAYS — Hellblazer #10
 ★★★½☆  3.5/5
 
 Sex & Death! Nor alive, nor dead, John navigates the Ethereal Realm after his latest encounter with Swamp Thing & Abby, whilst trying to stay out of reach from Nergal.
 
 ✍️ Writer: Jamie Delano
+✏️ Penciller: Richard Piers Rayner
+✒️ Inker: Mark Buckingham
+🎨 Colours: Lovern Kindzierski
 🖼️ Cover: Dave McKean
 
 🔥 Friends burned: +2 (total 6)
