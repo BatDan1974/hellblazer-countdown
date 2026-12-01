@@ -1,18 +1,18 @@
-# 📮 Next post — Hellblazer #10
+# 📮 Next post — Hellblazer #11
 
 **295 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Justice — Genesis  _(add it in Instagram when you post)_
+🎵 **Suggested track:** Ladytron — Seventeen  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-010.jpg)
+![Post card](public/posts/hb-011.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 295 DAYS — Hellblazer #10
-★★★½☆  3.5/5
+☠️ T-MINUS 295 DAYS — Hellblazer #11
+★★★★★  5/5
 
-Sex & Death! Nor alive, nor dead, John navigates the Ethereal Realm after his latest encounter with Swamp Thing & Abby, whilst trying to stay out of reach from Nergal.
+The long hinted events of Newcastle 1978 are finally revealed - time to burn ❤️‍🔥
 
 ✍️ Writer: Jamie Delano
 ✏️ Penciller: Richard Piers Rayner
@@ -20,13 +20,13 @@ Sex & Death! Nor alive, nor dead, John navigates the Ethereal Realm after his la
 🎨 Colours: Lovern Kindzierski
 🖼️ Cover: Dave McKean
 
-🔥 Friends burned: +2 (total 6)
-🚬 Cigs: +1 (total 73)
+🔥 Friends burned: +2 (total 8)
+🚬 Cigs: +7 (total 80)
 
-📖 Issue 10/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 11/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 10 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 11 to **Posted** in your tracker; the next Ready issue then appears here._
