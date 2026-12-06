@@ -29,7 +29,7 @@ import countdown as C
 SW, SH = 1080, 1920
 SHORTS_DIR = C.ROOT / "public" / "shorts"
 FPS = 30
-D_INTRO, D_ISSUE, D_OUTRO, XFADE = 2.6, 4.8, 4.8, 0.5
+D_INTRO, D_ISSUE, D_OUTRO, XFADE = 2.6, 5.8, 4.8, 0.5
 
 HASHTAGS = ("#Hellblazer #JohnConstantine #Shorts #DCComics #Vertigo #ComicBooks "
             "#Constantine #ComicCollector #ComicReview #JamieDelano #BatDan")
