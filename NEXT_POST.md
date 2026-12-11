@@ -1,32 +1,32 @@
-# 📮 Next post — Hellblazer #20
+# 📮 Next post — Hellblazer #21
 
-**286 days to go.**  Save the image, copy the caption, post to Instagram.
+**285 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Justice — Waters of Nazareth  _(add it in Instagram when you post)_
+🎵 **Suggested track:** Orbital — Satan  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-020.jpg)
+![Post card](public/posts/hb-021.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 286 DAYS — Hellblazer #20 · The Fear Machine
-★★★★½  4.5/5
+☠️ T-MINUS 285 DAYS — Hellblazer #21 · The Fear Machine
+★★★★★  5/5
 
-Serj joins John's crack team.. Loose ends and sacrifices are made in the name of the G.O.A.G!
+Can John's new associates survive sacrifice to G.O.A.G. - Hellblazer at its bloody bonkers best.
 
 ✍️ Writer: Jamie Delano
 ✏️ Penciller: Mark Buckingham
-✒️ Inker: Alfredo P. Alcala
+✒️ Inker: Alfredo P. Alcala, Alfredo Alcala
 🎨 Colours: Lovern Kindzierski
 🖼️ Cover: Dave McKean
 
-🔥 Friends burned: +0 (total 8)
-🚬 Cigs: +1 (total 105)
+🔥 Friends burned: +3 (total 11)
+🚬 Cigs: +1 (total 106)
 
-📖 Issue 20/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 21/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 20 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 21 to **Posted** in your tracker; the next Ready issue then appears here._
