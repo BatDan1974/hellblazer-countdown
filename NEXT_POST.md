@@ -1,32 +1,32 @@
-# 📮 Next post — Hellblazer #22
+# 📮 Next post — Hellblazer #23
 
-**284 days to go.**  Save the image, copy the caption, post to Instagram.
+**283 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Nine Inch Nails — The Becoming  _(add it in Instagram when you post)_
+🎵 **Suggested track:** Ladytron — Blue Jeans  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-022.jpg)
+![Post card](public/posts/hb-023.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 284 DAYS — Hellblazer #22 · The Fear Machine
-★★★★☆  4/5
+☠️ T-MINUS 283 DAYS — Hellblazer #23
+★★★☆☆  3/5
 
-Fear Machine Conclusion..Death, 3-somes, Rebirth?
+John heads back to civilization and visits Jerry The Dealer. Enter Watson, Holmes & Winnie the Pooh!
 
 ✍️ Writer: Jamie Delano
-✏️ Penciller: Mark Buckingham
-✒️ Inker: Alfredo P. Alcala, Alfredo Alcala
-🎨 Colours: Lovern Kindzierski
+✏️ Penciller: Ron Tiner, Dean Motter
+✒️ Inker: Ron Tiner
+🎨 Colours: Tom Ziuko
 🖼️ Cover: Kent Williams
 
-🔥 Friends burned: +2 (total 13)
-🚬 Cigs: +3 (total 109)
+🔥 Friends burned: +0 (total 13)
+🚬 Cigs: +6 (total 115)
 
-📖 Issue 22/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 23/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 22 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 23 to **Posted** in your tracker; the next Ready issue then appears here._
