@@ -29,6 +29,7 @@ jobs:
       - name: Build the next Ready issue's card and caption
         env:
           SHEET_CSV: ${{ secrets.SHEET_CSV_URL }}
+          COMICVINE_API_KEY: ${{ secrets.COMICVINE_API_KEY }}
         run: python countdown.py prepare
 
       - name: Build any completed recap Short (every 5 issues)

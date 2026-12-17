@@ -35,6 +35,8 @@ ROOT = Path(__file__).resolve().parent
 FONTS = ROOT / "assets" / "fonts"
 POSTS_DIR = ROOT / "public" / "posts"
 PHOTOS_DIR = ROOT / "photos"
+COVERS_DIR = ROOT / "covers"   # cache of auto-fetched Comic Vine covers (gitignored)
+CV_VOLUME_ID = "4008"          # Comic Vine volume id for Hellblazer (1988)
 OUT_DIR = ROOT / "out"
 
 DEFAULTS = {
@@ -366,6 +368,43 @@ def badge(img, x, y, size=84):
                              fill=WHITE, anchor="ms")
 
 
+def comicvine_cover(issue: int) -> Path | None:
+    """Fetch an issue's cover from Comic Vine into the local cache and return
+    its path. Needs COMICVINE_API_KEY in the environment. Never raises — a
+    missing cover must not stop the daily post."""
+    api_key = os.environ.get("COMICVINE_API_KEY", "").strip()
+    if not api_key:
+        return None
+    COVERS_DIR.mkdir(parents=True, exist_ok=True)
+    out = COVERS_DIR / f"{issue:03d}.jpg"
+    if out.is_file():
+        return out
+    headers = {"User-Agent": "BatDan-Hellblazer-Countdown/1.0 (github.com/BatDan1974)"}
+    try:
+        r = requests.get(
+            "https://comicvine.gamespot.com/api/issues/",
+            params={"api_key": api_key, "format": "json",
+                    "filter": f"volume:{CV_VOLUME_ID},issue_number:{issue}",
+                    "field_list": "issue_number,image", "limit": "1"},
+            headers=headers, timeout=30)
+        r.raise_for_status()
+        results = r.json().get("results") or []
+        if not results:
+            print(f"warning: Comic Vine has no cover for #{issue}", file=sys.stderr)
+            return None
+        img = results[0].get("image") or {}
+        url = img.get("original_url") or img.get("super_url") or img.get("medium_url")
+        if not url:
+            return None
+        ir = requests.get(url, headers=headers, timeout=30)
+        ir.raise_for_status()
+        out.write_bytes(ir.content)
+        return out
+    except Exception as exc:
+        print(f"warning: Comic Vine cover fetch failed for #{issue}: {exc}", file=sys.stderr)
+        return None
+
+
 def find_photo(row: dict) -> Image.Image | None:
     ref = (row.get("photo") or "").strip()
     try:
@@ -377,10 +416,13 @@ def find_photo(row: dict) -> Image.Image | None:
         n = row["issue"]
         for stem in (f"{n:03d}", f"{n}"):
             names += [f"{stem}{ext}" for ext in (".jpg", ".jpeg", ".png", ".webp")]
-        for name in names:
+        for name in names:                 # 1) your own photo always wins
             p = PHOTOS_DIR / name
             if p.is_file():
                 return ImageOps.exif_transpose(Image.open(p))
+        cv = comicvine_cover(n)            # 2) else fall back to Comic Vine
+        if cv is not None:
+            return ImageOps.exif_transpose(Image.open(cv))
     except Exception as exc:  # a bad photo must never stop the daily post
         print(f"warning: could not load photo for #{row['issue']}: {exc}", file=sys.stderr)
     return None
