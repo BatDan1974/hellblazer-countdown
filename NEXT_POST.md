@@ -1,32 +1,32 @@
-# 📮 Next post — Hellblazer #26
+# 📮 Next post — Hellblazer #27
 
-**280 days to go.**  Save the image, copy the caption, post to Instagram.
+**279 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Justice — Phantom  _(add it in Instagram when you post)_
+🎵 **Suggested track:** Dead Kennedys — Holiday in Cambodia  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-026.jpg)
+![Post card](public/posts/hb-027.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 280 DAYS — Hellblazer #26 · The Family Man
-★★★★☆  4/5
+☠️ T-MINUS 279 DAYS — Hellblazer #27 · The Family Man
+★★★★★  5/5
 
-Prometheus unchained in Thursdyke Moor with John and Una stuck in the middle.
+Neil Gaiman and Dave McKean deliver one of the most beloved Hellblazers ever.
 
-✍️ Writer: Grant Morrison
-✏️ Penciller: David Lloyd
-✒️ Inker: David Lloyd
-🎨 Colours: David Lloyd
-🖼️ Cover: David Lloyd
+✍️ Writer: Neil Gaiman
+✏️ Penciller: Dave McKean
+✒️ Inker: Dave McKean
+🎨 Colours: Dave McKean, Daniel Vozzo
+🖼️ Cover: Dave McKean
 
-🔥 Friends burned: +1 (total 14)
-🚬 Cigs: +3 (total 129)
+🔥 Friends burned: +0 (total 14)
+🚬 Cigs: +5 (total 134)
 
-📖 Issue 26/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 27/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 26 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 27 to **Posted** in your tracker; the next Ready issue then appears here._
