@@ -1,32 +1,32 @@
-# 📮 Next post — Hellblazer #27
+# 📮 Next post — Hellblazer #28
 
-**279 days to go.**  Save the image, copy the caption, post to Instagram.
+**278 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Dead Kennedys — Holiday in Cambodia  _(add it in Instagram when you post)_
+🎵 **Suggested track:** Orbital — The Box  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-027.jpg)
+![Post card](public/posts/hb-028.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 279 DAYS — Hellblazer #27 · The Family Man
-★★★★★  5/5
+☠️ T-MINUS 278 DAYS — Hellblazer #28 · The Family Man
+★★★☆☆  3/5
 
-Neil Gaiman and Dave McKean deliver one of the most beloved Hellblazers ever.
+After 3 fantastic 'filler' issues, The Family Man returns and pays Papa Constantine a visit...
 
-✍️ Writer: Neil Gaiman
-✏️ Penciller: Dave McKean
-✒️ Inker: Dave McKean
-🎨 Colours: Dave McKean, Daniel Vozzo
-🖼️ Cover: Dave McKean
+✍️ Writer: Jamie Delano
+✏️ Penciller: Ron Tiner
+✒️ Inker: Kev Walker
+🎨 Colours: Tom Ziuko
+🖼️ Cover: Kent Williams
 
-🔥 Friends burned: +0 (total 14)
-🚬 Cigs: +5 (total 134)
+🔥 Friends burned: +1 (total 15)
+🚬 Cigs: +5 (total 139)
 
-📖 Issue 27/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 28/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 27 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 28 to **Posted** in your tracker; the next Ready issue then appears here._
