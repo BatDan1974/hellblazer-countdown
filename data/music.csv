@@ -49,73 +49,253 @@ Issue,Track
 48,Justice — Canon
 49,Dead Kennedys — Moon Over Marin
 50,Orbital — One Perfect Sunrise
-51,Marnie — Hearts on Fire
-52,Ministry — Jesus Built My Hotrod
-53,DJ Shadow — Stem / Long Stem
-54,Phantogram — Fall in Love
-55,Nine Inch Nails — Head Like a Hole
-56,Ladytron — The Island
-57,LARD — Pineapple Face (Those Who Fear Tomorrow)
-58,PJ Harvey — Rid of Me
-59,Justice — Civilization
-60,Dead Kennedys — Chemical Warfare
-61,Orbital — P.E.T.R.O.L.
-62,Marnie — Alphabet Block
-63,Ministry — Stigmata
-64,DJ Shadow — The Number Song
-65,Phantogram — Don't Move
-66,Nine Inch Nails — Hurt
-67,Ladytron — White Elephant
-68,LARD — Drug Raid at 4AM
-69,PJ Harvey — Good Fortune
-70,Justice — New Lands
-71,Dead Kennedys — Police Truck
-72,Orbital — Chime
-73,Marnie — Lost Maps
-74,Ministry — Thieves
-75,DJ Shadow — Mongrel Meets His Maker
-76,Phantogram — Turning Into Stone
-77,Nine Inch Nails — The Great Below
-78,Ladytron — Burning Up
-79,LARD — I Am Your Clock
-80,PJ Harvey — 50ft Queenie
-81,"Justice — Audio, Video, Disco"
-82,Dead Kennedys — Bleed for Me
-83,Orbital — Are We Here?
-84,Marnie — A Heartbeat Away
-85,Ministry — Burning Inside
-86,DJ Shadow — Changeling
-87,Phantogram — Cruel World
-88,Nine Inch Nails — Survivalism
-89,Ladytron — International Dateline
-90,LARD — The Power of Lard
-91,PJ Harvey — This Is Love
-92,Justice — Helix
-93,Dead Kennedys — Let's Lynch the Landlord
-94,Orbital — Style
-95,Marnie — Electric Youth
-96,Ministry — So What
-97,DJ Shadow — You Can't Go Home Again
-98,Phantogram — Bad Dreams
-99,Nine Inch Nails — Mr. Self Destruct
-100,Ladytron — Tomorrow
-101,LARD — Hellfudge
-102,PJ Harvey — The Desperate Kingdom of Love
-103,Justice — Fire
-104,Dead Kennedys — Kill the Poor
-105,Orbital — Lush 3
-106,Marnie — Little Knives
-107,Ministry — Every Day Is Halloween
-108,DJ Shadow — Napalm Brain / Scatter Brain
-109,Phantogram — Howling at the Moon
-110,Nine Inch Nails — The Perfect Drug
-111,Ladytron — Playgirl
-112,LARD — Generation Execute
-113,PJ Harvey — The Wheel
-114,Justice — Chorus
-115,Dead Kennedys — Government Flu
-116,Orbital — Doctor?
-117,Marnie — Sugarland
-118,Ministry — The Land of Rape and Honey
-119,DJ Shadow — What Does Your Soul Look Like (Pt. 1)
-120,Phantogram — Destroyer
+51,New Order — Blue Monday
+52,Depeche Mode — Blasphemous Rumours
+53,Depeche Mode — Master and Servant
+54,Depeche Mode — Personal Jesus
+55,Depeche Mode — I Feel You
+56,Joy Division — Isolation
+57,Portishead — Glory Box
+58,Massive Attack — Unfinished Sympathy
+59,Soft Cell — Sex Dwarf
+60,Soft Cell — Seedy Films
+61,Soft Cell — Tainted Love
+62,Joy Division — Twenty Four Hours
+63,The Cure — Pictures of You
+64,The Cure — Fascination Street
+65,The Cure — One Hundred Years
+66,The Cure — A Forest
+67,New Order — Leave Me Alone
+68,The Cure — Plainsong
+69,Soft Cell — Bedsitter
+70,New Order — Your Silent Face
+71,New Order — Ceremony
+72,Ministry — N.W.O.
+73,Ministry — Thieves
+74,Ministry — Psalm 69
+75,Ministry — So What
+76,Joy Division — Dead Souls
+77,Ministry — Stigmata
+78,Nine Inch Nails — Mr. Self Destruct
+79,Nine Inch Nails — Heresy
+80,Nine Inch Nails — Burn
+81,Nine Inch Nails — We're in This Together
+82,Nine Inch Nails — Head Like a Hole
+83,Nine Inch Nails — The Day the World Went Away
+84,Nine Inch Nails — The Great Below
+85,Crystal Castles — Untrust Us
+86,Crystal Castles — Vanished
+87,Crystal Castles — Baptism
+88,Crystal Castles — Doe Deer
+89,Crystal Castles — Celestica
+90,Gary Numan — Down in the Park
+91,Portishead — Roads
+92,Depeche Mode — Condemnation
+93,Depeche Mode — Walking in My Shoes
+94,Depeche Mode — Barrel of a Gun
+95,Depeche Mode — In Your Room
+96,Depeche Mode — It's No Good
+97,Crystal Castles — Courtship Dating
+98,New Order — Thieves Like Us
+99,Dead Kennedys — Winnebago Warrior
+100,New Order — True Faith
+101,New Order — World in Motion
+102,Joy Division — New Dawn Fades
+103,Joy Division — Shadowplay
+104,Joy Division — Insight
+105,The Cure — Just Like Heaven
+106,Depeche Mode — A Question of Time
+107,Gary Numan — Films
+108,The Cure — Lullaby
+109,Massive Attack — Angel
+110,Dead Kennedys — Police Truck
+111,Dead Kennedys — Bleed for Me
+112,Dead Kennedys — Riot
+113,Dead Kennedys — Let's Lynch the Landlord
+114,Dead Kennedys — Kill the Poor
+115,Nine Inch Nails — Gave Up
+116,Crystal Castles — Suffocation
+117,Crystal Castles — Pap Smear
+118,New Order — Bizarre Love Triangle
+119,Massive Attack — Teardrop
+120,Depeche Mode — Never Let Me Down Again
+121,The Cure — Lovesong
+122,The Cure — Prayers for Rain
+123,The Cure — Disintegration
+124,The Cure — Homesick
+125,Crystal Castles — Kerosene
+126,Crystal Castles — Plague
+127,Crystal Castles — Wrath of God
+128,Crystal Castles — Deicide
+129,Ministry — Burning Inside
+130,Ministry — Khyber Pass
+131,Ministry — The Missing
+132,Ministry — No W
+133,Ministry — Lies
+134,Gary Numan — Cars
+135,Gary Numan — My Name Is Ruin
+136,Gary Numan — Love Hurt Bleed
+137,Gary Numan — Here in the Black
+138,Gary Numan — The Fall
+139,Gary Numan — I Am Dust
+140,Gary Numan — Metal
+141,Joy Division — Day of the Lords
+142,Joy Division — Transmission
+143,Crystal Castles — Not in Love
+144,Ministry — Breathe
+145,Ministry — Señor Peligro
+146,Nine Inch Nails — Closer
+147,Nine Inch Nails — Sanctified
+148,Nine Inch Nails — March of the Pigs
+149,Nine Inch Nails — Big Man with a Gun
+150,Nine Inch Nails — Ruiner
+151,Dead Kennedys — I Fought the Law
+152,Dead Kennedys — Forward to Death
+153,Dead Kennedys — Dead End
+154,Dead Kennedys — Halloween
+155,Dead Kennedys — Your Emotions
+156,Dead Kennedys — Drug Me
+157,DJ Shadow — Changeling
+158,DJ Shadow — Stem / Long Stem
+159,DJ Shadow — Organ Donor
+160,DJ Shadow — Mongrel Meets His Maker
+161,DJ Shadow — The Number Song
+162,Gary Numan — Everything Comes Down to This
+163,Gary Numan — A Prayer for the Unborn
+164,Ministry — Supernaut
+165,Ministry — Lay Lady Lay
+166,Ministry — TV II
+167,Ministry — Jesus Built My Hotrod
+168,Dead Kennedys — Stealing People's Mail
+169,Massive Attack — Risingson
+170,Portishead — Machine Gun
+171,Portishead — Mysterons
+172,Portishead — Sour Times
+173,Portishead — Cowboys
+174,Portishead — Only You
+175,The Cure — The Hanging Garden
+176,The Cure — Burn
+177,Depeche Mode — Policy of Truth
+178,Depeche Mode — Behind the Wheel
+179,Depeche Mode — Enjoy the Silence
+180,Depeche Mode — The Sinner in Me
+181,New Order — Love Vigilantes
+182,The Cure — The Drowning Man
+183,The Cure — The Figurehead
+184,Massive Attack — Inertia Creeps
+185,Massive Attack — Dissolved Girl
+186,Massive Attack — Group Four
+187,PJ Harvey — Rid of Me
+188,PJ Harvey — The Devil
+189,Crystal Castles — Violent Youth
+190,Crystal Castles — Intimate
+191,Crystal Castles — Empathy
+192,Crystal Castles — Affection
+193,Crystal Castles — Sad Eyes
+194,Nine Inch Nails — The Fragile
+195,Ladytron — Runaway
+196,Ladytron — The Island
+197,Depeche Mode — Precious
+198,Depeche Mode — Wrong
+199,Depeche Mode — John the Revelator
+200,New Order — Regret
+201,Orbital — Are We Here?
+202,The Cure — In Between Days
+203,The Cure — Boys Don't Cry
+204,The Cure — Close to Me
+205,The Cure — Hot Hot Hot!!!
+206,Massive Attack — Paradise Circus
+207,Joy Division — Heart and Soul
+208,Joy Division — The Eternal
+209,Joy Division — Decades
+210,Joy Division — She's Lost Control
+211,Joy Division — Colony
+212,Joy Division — Candidate
+213,Depeche Mode — Somebody
+214,Phantogram — Fall in Love
+215,Phantogram — Don't Move
+216,Crystal Castles — Mercenary
+217,Crystal Castles — Frail
+218,Crystal Castles — Insulin
+219,Crystal Castles — Transgender
+220,Crystal Castles — Child I Will Hurt You
+221,Crystal Castles — Telepath
+222,Crystal Castles — Char
+223,Ministry — Deity
+224,PJ Harvey — 50ft Queenie
+225,PJ Harvey — This Is Love
+226,PJ Harvey — The Desperate Kingdom of Love
+227,PJ Harvey — The Wheel
+228,PJ Harvey — Dry
+229,New Order — Run
+230,Orbital — Chime
+231,Orbital — P.E.T.R.O.L.
+232,Orbital — Lush 3
+233,Orbital — Style
+234,Justice — Civilization
+235,Justice — New Lands
+236,"Justice — Audio, Video, Disco"
+237,Justice — Helix
+238,Massive Attack — Safe from Harm
+239,Portishead — The Rip
+240,Depeche Mode — Corrupt
+241,Depeche Mode — Black Celebration
+242,Depeche Mode — Fly on the Windscreen
+243,PJ Harvey — Oh My Lover
+244,PJ Harvey — Sheela-Na-Gig
+245,Joy Division — Interzone
+246,Joy Division — Digital
+247,New Order — Everything's Gone Green
+248,New Order — Temptation
+249,New Order — Ultraviolence
+250,New Order — 1963
+251,DJ Shadow — Dark Days
+252,DJ Shadow — You Can't Go Home Again
+253,DJ Shadow — Napalm Brain / Scatter Brain
+254,Ladytron — White Elephant
+255,Ladytron — Burning Up
+256,The Cure — A Night Like This
+257,The Cure — Push
+258,The Cure — From the Edge of the Deep Green Sea
+259,Portishead — Wandering Star
+260,The Cure — Friday I'm in Love
+261,Massive Attack — Karmacoma
+262,Massive Attack — Black Milk
+263,Massive Attack — Future Proof
+264,Massive Attack — Protection
+265,Dead Kennedys — Government Flu
+266,Dead Kennedys — California Über Alles
+267,Crystal Castles — Vietnam
+268,Crystal Castles — Reckless
+269,Crystal Castles — Kept
+270,Crystal Castles — Alice Practice
+271,New Order — Dream Attack
+272,New Order — The Perfect Kiss
+273,New Order — Confusion
+274,New Order — Fine Time
+275,New Order — Crystal
+276,Gary Numan — Are 'Friends' Electric?
+277,Ladytron — International Dateline
+278,Ladytron — Tomorrow
+279,Ladytron — Playgirl
+280,Ladytron — True Mathematics
+281,Ladytron — The Animals
+282,Joy Division — Disorder
+283,Depeche Mode — World in My Eyes
+284,Depeche Mode — Stripped
+285,Depeche Mode — Strangelove
+286,Depeche Mode — Everything Counts
+287,Depeche Mode — People Are People
+288,Depeche Mode — A Question of Lust
+289,Depeche Mode — Home
+290,Depeche Mode — Ghosts Again
+291,Depeche Mode — A Pain That I'm Used To
+292,Gary Numan — M.E.
+293,Joy Division — Wilderness
+294,Joy Division — Passover
+295,Joy Division — A Means to an End
+296,Joy Division — These Days
+297,Joy Division — Warsaw
+298,Joy Division — Love Will Tear Us Apart
+299,Joy Division — Atmosphere
+300,Nine Inch Nails — Hurt
