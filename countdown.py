@@ -95,6 +95,7 @@ HEADER_MAP = {
 
 CLZ_FILE = ROOT / "data" / "clz.csv"   # creators + story arc exported from CLZ (fallback if the tracker has none)
 MUSIC_FILE = ROOT / "data" / "music.csv"   # suggested Instagram track per issue (shown as a reminder in NEXT_POST.md)
+SYNOPSIS_FILE = ROOT / "data" / "synopsis-drafts.csv"   # fallback take/synopsis when the tracker's Take is blank
 
 
 def norm_header(h) -> str:
@@ -138,6 +139,18 @@ def load_music() -> dict[int, str]:
             n = to_int(rec.get("Issue"), 0)
             if n > 0:
                 out[n] = (rec.get("Track") or "").strip()
+    return out
+
+
+def load_synopses() -> dict[int, str]:
+    if not SYNOPSIS_FILE.exists():
+        return {}
+    out: dict[int, str] = {}
+    with open(SYNOPSIS_FILE, newline="", encoding="utf-8-sig") as fh:
+        for rec in csv.DictReader(fh):
+            n = to_int(rec.get("Issue"), 0)
+            if n > 0:
+                out[n] = (rec.get("Synopsis") or "").strip()
     return out
 
 
@@ -198,11 +211,13 @@ def load_rows(source: str) -> list[dict]:
     rows.sort(key=lambda r: r["issue"])
     clz = load_clz()
     music = load_music()
+    drafts = load_synopses()
     for r in rows:  # tracker values win; CLZ fills the gaps; your own "Arc / title" beats CLZ's story arc
         for k in ("writer", "artist", "cover_artist", "story_arc", "penciller", "inker", "colorist"):
             r[k] = r[k] or clz.get(r["issue"], {}).get(k, "")
         r["arc"] = r["arc"] or r["story_arc"]
         r["music"] = music.get(r["issue"], "")
+        r["take"] = r["take"] or drafts.get(r["issue"], "")  # draft synopsis when you left Take blank
     f_tot = c_tot = 0
     for r in rows:  # running totals always follow issue order, whatever the sheet says
         f_tot += r["friends"]
