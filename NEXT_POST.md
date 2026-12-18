@@ -1,18 +1,18 @@
-# 📮 Next post — Hellblazer #28
+# 📮 Next post — Hellblazer #29
 
 **278 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Orbital — The Box  _(add it in Instagram when you post)_
+🎵 **Suggested track:** Marnie — Gold  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-028.jpg)
+![Post card](public/posts/hb-029.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 278 DAYS — Hellblazer #28 · The Family Man
-★★★☆☆  3/5
+☠️ T-MINUS 278 DAYS — Hellblazer #29 · The Family Man
+★★★★½  4.5/5
 
-After 3 fantastic 'filler' issues, The Family Man returns and pays Papa Constantine a visit...
+The ghost of John's dead Dad is haunting his niece and unsurprisingly it's all John's fault!
 
 ✍️ Writer: Jamie Delano
 ✏️ Penciller: Ron Tiner
@@ -20,13 +20,13 @@ After 3 fantastic 'filler' issues, The Family Man returns and pays Papa Constant
 🎨 Colours: Tom Ziuko
 🖼️ Cover: Kent Williams
 
-🔥 Friends burned: +1 (total 15)
-🚬 Cigs: +5 (total 139)
+🔥 Friends burned: +0 (total 15)
+🚬 Cigs: +3 (total 142)
 
-📖 Issue 28/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 29/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 28 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 29 to **Posted** in your tracker; the next Ready issue then appears here._
