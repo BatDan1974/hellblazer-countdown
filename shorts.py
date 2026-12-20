@@ -25,6 +25,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 
 import countdown as C
+import shorts_templates as T
 
 SW, SH = 1080, 1920
 SHORTS_DIR = C.ROOT / "public" / "shorts"
@@ -206,7 +207,8 @@ def encode(frames: list[Path], durations: list[float], out: Path) -> None:
 
 # --------------------------------------------------------------------------- command
 
-def build(milestone: int, source: str, require_posted: bool = False, rows: dict | None = None) -> Path | None:
+def build(milestone: int, source: str, require_posted: bool = False, rows: dict | None = None,
+          template: int | None = None, suffix: str = "") -> Path | None:
     cfg = C.load_config()
     if rows is None:
         rows = {r["issue"]: r for r in C.load_rows(source)}
@@ -224,37 +226,54 @@ def build(milestone: int, source: str, require_posted: bool = False, rows: dict 
     if missing:
         print(f"Missing cards for issues {missing} — build/post those first.")
         return None
+    # template 0 = classic look; 1-4 = the rotating templates; None = rotate by block
+    tpl = template if template is not None else T.pick_template(milestone)
+    if tpl == 0:
+        mk_intro, mk_issue, mk_outro = intro_frame, issue_frame, outro_frame
+    else:
+        spec = T.TEMPLATES[tpl]
+        mk_intro, mk_issue, mk_outro = spec["intro"], spec["issue"], spec["outro"]
     days = C.countdown_ctx(cfg, C.today_for(cfg, None))["days"]
     tmp = Path(tempfile.mkdtemp())
-    frames = [intro_frame(cfg, lo, hi, days, tmp)]
+    frames = [mk_intro(cfg, lo, hi, days, tmp)]
     durs = [D_INTRO]
     for k, r in enumerate(issues, 1):
-        frames.append(issue_frame(cfg, r, C.POSTS_DIR / f"hb-{r['issue']:03d}.jpg", k, len(issues), tmp))
+        frames.append(mk_issue(cfg, r, C.POSTS_DIR / f"hb-{r['issue']:03d}.jpg", k, len(issues), tmp))
         durs.append(D_ISSUE)
-    frames.append(outro_frame(cfg, issues, days, tmp))
+    frames.append(mk_outro(cfg, issues, days, tmp))
     durs.append(D_OUTRO)
-    out = SHORTS_DIR / f"hb-{lo:03d}-{hi:03d}.mp4"
+    base = f"hb-{lo:03d}-{hi:03d}" + (f"-{suffix}" if suffix else "")
+    out = SHORTS_DIR / f"{base}.mp4"
     encode(frames, durs, out)
     shutil.rmtree(tmp, ignore_errors=True)
-    write_short_meta(cfg, issues, out.with_suffix(".txt"))
-    print(f"Short -> {out}")
+    write_short_meta(cfg, issues, out.with_suffix(".txt"), tpl)
+    print(f"Short [{T.TEMPLATES[tpl]['name'] if tpl else 'Classic'}] -> {out}")
     return out
 
 
-def write_short_meta(cfg: dict, issues: list[dict], out_txt: Path) -> None:
-    """Ready-to-paste YouTube title, description (with hashtags) and tags."""
+def write_short_meta(cfg: dict, issues: list[dict], out_txt: Path, template: int = 0) -> None:
+    """Ready-to-paste YouTube title, description (with hashtags) and tags.
+
+    The title + opening line vary with the template so the rotating Shorts
+    don't all share identical copy."""
     lo, hi = issues[0]["issue"], issues[-1]["issue"]
     total = cfg["total_issues"]
     f_tot, c_tot = issues[-1]["friends_total"], issues[-1]["cigs_total"]
     scored = [r for r in issues if r.get("score") is not None]
     best = max(scored, key=lambda r: r["score"]) if scored else None
     anniv = C.date.fromisoformat(cfg["anniversary"]).strftime("%d %b %Y").lstrip("0")
-    opener = "The first five issues of Hellblazer, down." if lo == 1 else \
-             f"Hellblazer issues {lo}–{hi}, done."
     pick = f"\n⭐ Pick of the five: #{best['issue']} ({best['score']:g}/5)" if best else ""
-    title = f"Hellblazer #{lo}–{hi} Recap | Reading All 300 Before the 40th Anniversary"
+    if template and template in T.TEMPLATES:
+        spec = T.TEMPLATES[template]
+        title = spec["title"](lo, hi)
+        opener = spec["opener"](lo, hi, total - hi, anniv)
+    else:
+        title = f"Hellblazer #{lo}–{hi} Recap | Reading All 300 Before the 40th Anniversary"
+        base_open = "The first five issues of Hellblazer, down." if lo == 1 else \
+                    f"Hellblazer issues {lo}–{hi}, done."
+        opener = f"{base_open} {total - hi} to go before John Constantine's solo debut turns 40 on {anniv}."
     desc = (
-        f"{opener} {total - hi} to go before John Constantine's solo debut turns 40 on {anniv}.\n\n"
+        f"{opener}\n\n"
         f"🔥 Friends burned so far: {f_tot}\n"
         f"🚬 Cigs smoked so far: {c_tot}{pick}\n\n"
         f"Daily countdown on Instagram → {cfg['handle']}\n"
@@ -292,12 +311,15 @@ def main():
     ap.add_argument("--milestone", type=int, help="last issue of the 5-block (5, 10, 15, ...)")
     ap.add_argument("--auto", action="store_true", help="build any completed 5-block that has no Short yet")
     ap.add_argument("--source", help="CSV/URL; defaults to SHEET_CSV env or tracker.csv")
+    ap.add_argument("--template", type=int, default=None,
+                    help="0=classic, 1=Dossier, 2=Neon, 3=Newsprint, 4=Smoke; omit to rotate by block")
+    ap.add_argument("--suffix", default="", help="append to output filename (for side-by-side examples)")
     a = ap.parse_args()
     src = a.source or __import__("os").environ.get("SHEET_CSV") or "tracker.csv"
     if a.auto:
         build_auto(src)
     elif a.milestone:
-        build(a.milestone, src)
+        build(a.milestone, src, template=a.template, suffix=a.suffix)
     else:
         ap.error("pass --auto or --milestone N")
 
