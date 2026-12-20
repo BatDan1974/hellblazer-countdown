@@ -1,6 +1,6 @@
 # 📮 Next post — Hellblazer #29
 
-**277 days to go.**  Save the image, copy the caption, post to Instagram.
+**276 days to go.**  Save the image, copy the caption, post to Instagram.
 
 🎵 **Suggested track:** Marnie — Submariner  _(add it in Instagram when you post)_
 
@@ -9,7 +9,7 @@
 ### Caption
 
 ```
-☠️ T-MINUS 277 DAYS — Hellblazer #29 · The Family Man
+☠️ T-MINUS 276 DAYS — Hellblazer #29 · The Family Man
 ★★★☆☆  3/5
 
 Menace someone John cares about and you'll learn exactly how dangerous a frightened, furious bastard can be. The Family Man's about to find out the hard way.
