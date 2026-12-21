@@ -1,32 +1,32 @@
-# 📮 Next post — Hellblazer #30
+# 📮 Next post — Hellblazer #31
 
-**276 days to go.**  Save the image, copy the caption, post to Instagram.
+**275 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Ministry — Scarecrow  _(add it in Instagram when you post)_
+🎵 **Suggested track:** DJ Shadow — Giving Up the Ghost  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-030.jpg)
+![Post card](public/posts/hb-031.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 276 DAYS — Hellblazer #30 · The Family Man
-★★★☆☆  3/5
+☠️ T-MINUS 275 DAYS — Hellblazer #31
+★★★★½  4.5/5
 
-No more running. Constantine vs the Family Man, settled the only way it can be. One of Delano's nastiest, most human horrors hits its brutal finish.
+The ghost of John's dead Dad is haunting his niece and unsurprisingly it's all John's fault!
 
 ✍️ Writer: Jamie Delano
-✏️ Penciller: Ron Tiner
-✒️ Inker: Mark Buckingham
+✏️ Penciller: Sean Phillips
+✒️ Inker: Sean Phillips
 🎨 Colours: Tom Ziuko
 🖼️ Cover: Kent Williams
 
 🔥 Friends burned: +0 (total 15)
-🚬 Cigs: +3 (total 148)
+🚬 Cigs: +4 (total 152)
 
-📖 Issue 30/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 31/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 30 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 31 to **Posted** in your tracker; the next Ready issue then appears here._
