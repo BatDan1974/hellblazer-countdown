@@ -1,32 +1,32 @@
-# 📮 Next post — Hellblazer #32
+# 📮 Next post — Hellblazer #33
 
-**274 days to go.**  Save the image, copy the caption, post to Instagram.
+**273 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Phantogram — When I'm Small  _(add it in Instagram when you post)_
+🎵 **Suggested track:** Nine Inch Nails — Reptile  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-032.jpg)
+![Post card](public/posts/hb-033.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 274 DAYS — Hellblazer #32
-★★★☆☆  3/5
+☠️ T-MINUS 273 DAYS — Hellblazer #33
+★★½☆☆  2.5/5
 
-A malevolent spirit drives a pack of wild dogs to hunt people as prey, and John steps in to break it.
+John notices his usual supernatural dread has gone quiet and goes looking for it, though something may be looking for him first.
 
-✍️ Writer: Dick Foreman
-✏️ Penciller: Steve Pugh
-✒️ Inker: Steve Pugh
+✍️ Writer: Jamie Delano
+✏️ Penciller: Dean Motter
+✒️ Inker: Mark Pennington
 🎨 Colours: Tom Ziuko
 🖼️ Cover: Kent Williams
 
 🔥 Friends burned: +0 (total 15)
-🚬 Cigs: +4 (total 156)
+🚬 Cigs: +2 (total 158)
 
-📖 Issue 32/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 33/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 32 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 33 to **Posted** in your tracker; the next Ready issue then appears here._
