@@ -19,6 +19,7 @@ runner renders them identically.
 from __future__ import annotations
 
 import math
+import random
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
@@ -570,6 +571,178 @@ def t4_outro(cfg, issues, days, tmp):
 
 
 # =========================================================================
+# 5 — MIDWINTER (one-off dark Christmas special; not in the rotation)
+# =========================================================================
+
+XRED = (198, 42, 44)
+XGREEN = (54, 128, 78)
+FROST = (214, 230, 242)
+
+_xmas_base = None
+
+
+def _snowflake(d, cx, cy, R, color, w=3):
+    for k in range(6):
+        a = math.radians(k * 60)
+        d.line((cx, cy, cx + R * math.cos(a), cy + R * math.sin(a)), fill=color, width=w)
+        for s in (0.5, 0.78):
+            bx, by = cx + R * s * math.cos(a), cy + R * s * math.sin(a)
+            for da in (-38, 38):
+                a2 = a + math.radians(da)
+                d.line((bx, by, bx + R * 0.24 * math.cos(a2), by + R * 0.24 * math.sin(a2)),
+                       fill=color, width=max(1, w - 1))
+
+
+def _xmas_bg():
+    """Cold midwinter base: blue-black gradient + frost corners + string-light bokeh."""
+    global _xmas_base
+    if _xmas_base is not None:
+        return _xmas_base.copy()
+    grad = Image.linear_gradient("L").resize((SW, SH))
+    bg = ImageOps.colorize(grad, black=(6, 8, 16), white=(16, 21, 36)).convert("RGBA")
+    # frost glows, upper corners
+    for fx in (120, SW - 120):
+        fg = Image.new("L", (SW, SH), 0)
+        ImageDraw.Draw(fg).ellipse((fx - 360, -360, fx + 360, 360), fill=90)
+        bg.alpha_composite(glow_mask(fg, (150, 180, 220), 120, 0.5))
+    # distant warm window glow, bottom centre
+    wg = Image.new("L", (SW, SH), 0)
+    ImageDraw.Draw(wg).ellipse((SW / 2 - 320, SH - 300, SW / 2 + 320, SH + 260), fill=70)
+    bg.alpha_composite(glow_mask(wg, (255, 150, 70), 120, 0.4))
+    # string-light bokeh across the top
+    rnd = random.Random(7)
+    bok = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(bok)
+    for _ in range(16):
+        x, y, r = rnd.randint(30, SW - 30), rnd.randint(50, 300), rnd.randint(9, 20)
+        c = rnd.choice([XRED, XGREEN, GOLD, (70, 140, 255)])
+        bd.ellipse((x - r, y - r, x + r, y + r), fill=c + (rnd.randint(45, 95),))
+    bg.alpha_composite(bok.filter(ImageFilter.GaussianBlur(9)))
+    vig = Image.radial_gradient("L").resize((SW, SH)).point(lambda v: int(max(0, v - 60) * 0.95))
+    bg.paste((0, 0, 0), mask=vig)
+    _xmas_base = bg
+    return bg.copy()
+
+
+def _snow(img, seed, n=140):
+    rnd = random.Random(seed)
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    for _ in range(n):
+        x, y = rnd.randint(0, SW), rnd.randint(0, SH)
+        r = rnd.choice([2, 2, 3, 3, 4, 5])
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(236, 243, 251, rnd.randint(70, 185)))
+    img.alpha_composite(layer.filter(ImageFilter.GaussianBlur(0.6)))
+
+
+def _snowcap(img, cx, cy, cw):
+    cap = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(cap).rounded_rectangle((cx - 10, cy - 16, cx + cw + 10, cy + 20),
+                                          radius=16, fill=(240, 246, 251, 230))
+    img.alpha_composite(cap.filter(ImageFilter.GaussianBlur(5)))
+
+
+def _flake_rule(img, y, color=FROST):
+    d = ImageDraw.Draw(img)
+    d.line((SW / 2 - 230, y, SW / 2 - 60, y), fill=color, width=2)
+    d.line((SW / 2 + 60, y, SW / 2 + 230, y), fill=color, width=2)
+    _snowflake(d, SW / 2, y, 26, color, 3)
+
+
+def t5_intro(cfg, lo, hi, days, tmp):
+    img = _xmas_bg()
+    _snow(img, seed=1)
+    C.badge(img, SW // 2 - 88, 270, 176)
+    d = ImageDraw.Draw(img)
+    C.draw_tracked(d, SW / 2, 606, cfg["series"], f(ANTON, 94), WHITE, 6, "center")
+    C.draw_tracked(d, SW / 2, 664, "A DARK CHRISTMAS SPECIAL", f(SEMI, 28), XRED, 5, "center")
+    C.glow_text(img, (SW / 2 - C.tracked_width("GHOSTS OF", f(ANTON, 104), 3) / 2, 860),
+                "GHOSTS OF", f(ANTON, 104), FROST, (70, 120, 200), radius=24)
+    C.glow_text(img, (SW / 2 - C.tracked_width("ISSUES PAST", f(ANTON, 104), 3) / 2, 980),
+                "ISSUES PAST", f(ANTON, 104), FROST, (70, 120, 200), radius=24)
+    d = ImageDraw.Draw(img)
+    C.draw_tracked(d, SW / 2, 1096, f"ISSUES {lo}–{hi}", f(BOLD, 44), XGREEN, 4, "center")
+    _flake_rule(img, 1180)
+    C.glow_text(img, (SW / 2 - f(ANTON, 230).getlength(str(days)) / 2, 1470), str(days),
+                f(ANTON, 230), FROST, (70, 120, 200), radius=26)
+    d = ImageDraw.Draw(img)
+    C.draw_tracked(d, SW / 2, 1548, "DAYS TO GO", f(ANTON, 52), XRED, 4, "center")
+    C.draw_tracked(d, SW / 2, 1602, "UNTIL #1 TURNS 40", f(SEMI, 28), MUTED, 3, "center")
+    return save(img, tmp / "00_intro.jpg")
+
+
+def t5_issue(cfg, row, card_path, idx, total, tmp):
+    img = _xmas_bg()
+    _snow(img, seed=10 + idx)
+    d = ImageDraw.Draw(img)
+    C.badge(img, 56, 70, 92)
+    d = ImageDraw.Draw(img)
+    C.draw_tracked(d, 172, 116, cfg["series"], f(ANTON, 44), WHITE, 4)
+    C.draw_tracked(d, 174, 150, f"RECAP · {idx} OF {total}", f(SEMI, 26), XRED, 4)
+    cw = 940
+    card = hero(card_path, cw)
+    cx, cy = (SW - cw) // 2, 262
+    card_shadow(img, card, cx, cy, radius=30, alpha=190)
+    _snowcap(img, cx, cy, cw)
+    d = ImageDraw.Draw(img)
+    fy = cy + card.height + 54
+    _flake_rule(img, fy)
+    C.draw_tracked(d, SW / 2, fy + 66, "RUNNING TALLY", f(SEMI, 28), MUTED, 6, "center")
+    ny = fy + 166
+    flame, cig = C.flame_icon(64), C.cigarette_icon(104, 64)
+    img.alpha_composite(flame, (268, ny - 64))
+    d = ImageDraw.Draw(img)
+    d.text((348, ny), f"{row['friends_total']}", font=f(ANTON, 72), fill=FROST, anchor="ls")
+    img.alpha_composite(cig, (604, ny - 56))
+    d = ImageDraw.Draw(img)
+    d.text((724, ny), f"{row['cigs_total']}", font=f(ANTON, 72), fill=AMBER, anchor="ls")
+    return save(img, tmp / f"{idx:02d}_issue{row['issue']:03d}.jpg")
+
+
+def t5_outro(cfg, issues, days, tmp):
+    total = cfg["total_issues"]
+    hi = issues[-1]["issue"]
+    img = _xmas_bg()
+    _snow(img, seed=99)
+    C.badge(img, SW // 2 - 80, 150, 160)
+    C.glow_text(img, (SW / 2 - C.tracked_width(f"{hi} DOWN", f(ANTON, 116), 4) / 2, 470),
+                f"{hi} DOWN", f(ANTON, 116), FROST, (70, 120, 200), radius=24)
+    d = ImageDraw.Draw(img)
+    C.draw_tracked(d, SW / 2, 538, f"{total - hi} TO GO", f(BOLD, 52), XRED, 4, "center")
+    _flake_rule(img, 648)
+    f_tot, c_tot = issues[-1]["friends_total"], issues[-1]["cigs_total"]
+    C.draw_tracked(d, SW / 2, 716, "THE TALLY SO FAR", f(SEMI, 32), MUTED, 6, "center")
+
+    def stat(base_y, icon, number, label, col=FROST):
+        fo = f(ANTON, 120)
+        s = str(number)
+        nw = fo.getlength(s)
+        gap = 30
+        x0 = (SW - (icon.width + gap + nw)) / 2
+        img.alpha_composite(icon, (int(x0), int(base_y - icon.height + 6)))
+        dd = ImageDraw.Draw(img)
+        dd.text((x0 + icon.width + gap, base_y), s, font=fo, fill=col, anchor="ls")
+        C.draw_tracked(dd, SW / 2, base_y + 48, label, f(SEMI, 30), XGREEN, 3, "center")
+
+    stat(846, C.flame_icon(92), f_tot, "FRIENDS BURNED")
+    stat(1056, C.cigarette_icon(150, 92), c_tot, "CIGARETTES SMOKED", col=AMBER)
+    scored = [r for r in issues if r.get("score") is not None]
+    if scored:
+        best = max(scored, key=lambda r: r["score"])
+        _flake_rule(img, 1176)
+        d = ImageDraw.Draw(img)
+        C.draw_tracked(d, SW / 2, 1244, "PICK OF THE FIVE", f(SEMI, 32), MUTED, 6, "center")
+        C.draw_stars(img, int((SW - (5 * 58 + 4 * 12)) / 2), 1292, best["score"], size=58, gap=12)
+        d = ImageDraw.Draw(img)
+        C.draw_tracked(d, SW / 2, 1426, f"#{best['issue']}   ·   {best['score']:g}/5", f(BOLD, 50), GOLD, 2, "center")
+    d = ImageDraw.Draw(img)
+    C.draw_tracked(d, SW / 2, 1554, "SEASON'S GREETINGS FROM", f(SEMI, 30), XRED, 4, "center")
+    C.draw_tracked(d, SW / 2, 1624, cfg["handle"], f(ANTON, 60), FROST, 2, "center")
+    C.draw_tracked(d, SW / 2, 1714, "FULL REVIEWS ON YOUTUBE · BATDAN", f(SEMI, 28), MUTED, 4, "center")
+    return save(img, tmp / "99_outro.jpg")
+
+
+# =========================================================================
 # registry + rotation
 # =========================================================================
 
@@ -602,8 +775,17 @@ TEMPLATES = {
         "opener": lambda lo, hi, rem, anniv: (
             f"Another five, up in smoke — Hellblazer #{lo}–{hi}. {rem} to go before #1 turns 40 on {anniv}."),
     },
+    5: {
+        "name": "Midwinter",
+        "intro": t5_intro, "issue": t5_issue, "outro": t5_outro,
+        "title": lambda lo, hi: f"Hellblazer #{lo}–{hi}: A Dark Christmas Special | Reading All 300 Before the 40th",
+        "opener": lambda lo, hi, rem, anniv: (
+            f"Season's greetings from the pit — Hellblazer #{lo}–{hi} by cold midwinter light. "
+            f"{rem} to go before #1 turns 40 on {anniv}."),
+    },
 }
 
+# Only 1-4 auto-rotate; 5 (Midwinter) is a one-off summoned with --template 5.
 ROTATION = [1, 2, 3, 4]
 
 
