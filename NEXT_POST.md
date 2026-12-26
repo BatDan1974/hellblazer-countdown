@@ -1,18 +1,18 @@
-# 📮 Next post — Hellblazer #35
+# 📮 Next post — Hellblazer #36
 
-**271 days to go.**  Save the image, copy the caption, post to Instagram.
+**270 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** LARD — Time to Melt  _(add it in Instagram when you post)_
+🎵 **Suggested track:** PJ Harvey — We Float  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-035.jpg)
+![Post card](public/posts/hb-036.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 271 DAYS — Hellblazer #35
-★★★★☆  4/5
+☠️ T-MINUS 270 DAYS — Hellblazer #36
+★★★☆☆  3/5
 
-A trip back to John's childhood, where a long-buried incident sheds light on the origins of his troubled mind.
+John is flung bodily into the future to witness his own death, some fifty years down the line.
 
 ✍️ Writer: Jamie Delano
 ✏️ Penciller: Sean Phillips
@@ -21,12 +21,12 @@ A trip back to John's childhood, where a long-buried incident sheds light on the
 🖼️ Cover: Kent Williams
 
 🔥 Friends burned: +0 (total 15)
-🚬 Cigs: +0 (total 162)
+🚬 Cigs: +2 (total 164)
 
-📖 Issue 35/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 36/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 35 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 36 to **Posted** in your tracker; the next Ready issue then appears here._
