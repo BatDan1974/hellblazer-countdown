@@ -1,18 +1,18 @@
-# 📮 Next post — Hellblazer #38
+# 📮 Next post — Hellblazer #39
 
-**268 days to go.**  Save the image, copy the caption, post to Instagram.
+**267 days to go.**  Save the image, copy the caption, post to Instagram.
 
-🎵 **Suggested track:** Dead Kennedys — Soup Is Good Food  _(add it in Instagram when you post)_
+🎵 **Suggested track:** Orbital — The Girl with the Sun in Her Head  _(add it in Instagram when you post)_
 
-![Post card](public/posts/hb-038.jpg)
+![Post card](public/posts/hb-039.jpg)
 
 ### Caption
 
 ```
-☠️ T-MINUS 268 DAYS — Hellblazer #38
+☠️ T-MINUS 267 DAYS — Hellblazer #39
 ★★★☆☆  3/5
 
-The road story darkens as John confronts a deranged hog-butcher whose grisly trade is tangled with his twisted urges.
+Aboard the Heart of Gold, John heads to Scotland chasing Zed and the scattered remnants of the Pagan Nation.
 
 ✍️ Writer: Jamie Delano
 ✏️ Penciller: Steve Pugh
@@ -21,12 +21,12 @@ The road story darkens as John confronts a deranged hog-butcher whose grisly tra
 🖼️ Cover: Kent Williams
 
 🔥 Friends burned: +0 (total 15)
-🚬 Cigs: +0 (total 167)
+🚬 Cigs: +2 (total 169)
 
-📖 Issue 38/300 — reading the whole run before #1 turns 40 on 22 September 2027.
+📖 Issue 39/300 — reading the whole run before #1 turns 40 on 22 September 2027.
 
 #hellblazer #johnconstantine #vertigocomics #dccomics #comicbooks #comiccollector #comicsofinstagram #readingchallenge #hellblazer40
 ```
 
 ---
-_After you post this, set issue 38 to **Posted** in your tracker; the next Ready issue then appears here._
+_After you post this, set issue 39 to **Posted** in your tracker; the next Ready issue then appears here._
