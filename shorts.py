@@ -247,6 +247,12 @@ def build(milestone: int, source: str, require_posted: bool = False, rows: dict 
     encode(frames, durs, out)
     shutil.rmtree(tmp, ignore_errors=True)
     write_short_meta(cfg, issues, out.with_suffix(".txt"), tpl)
+    # matching vertical thumbnail (accent + arc track the block's template)
+    try:
+        import short_thumb
+        short_thumb.build_thumb(milestone, rows=rows, out=out.with_name(out.stem + "-thumb.jpg"))
+    except Exception as e:
+        print(f"thumb skipped: {e}")
     print(f"Short [{T.TEMPLATES[tpl]['name'] if tpl else 'Classic'}] -> {out}")
     return out
 
