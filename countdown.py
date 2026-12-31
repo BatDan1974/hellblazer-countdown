@@ -33,6 +33,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parent
 FONTS = ROOT / "assets" / "fonts"
+HBLOGO = ROOT / "assets" / "hellblazer-logo.png"
 POSTS_DIR = ROOT / "public" / "posts"
 PHOTOS_DIR = ROOT / "photos"
 COVERS_DIR = ROOT / "covers"   # cache of auto-fetched Comic Vine covers (gitignored)
@@ -500,8 +501,15 @@ def render_post(row: dict, cfg: dict, ctx: dict, out_path: Path, photo: Image.Im
     days = ctx["days"]
     anniv_txt = ctx["anniv"].strftime("%d %b %Y").lstrip("0").upper()
 
-    # header
-    draw_tracked(d, 60, 92, cfg["series"], font(ANTON, 56), WHITE, 7)
+    # header — Hellblazer logo top-left (falls back to wordmark if the file is missing)
+    try:
+        _lg = Image.open(HBLOGO).convert("RGBA")
+        _lh = 80
+        _lg = _lg.resize((round(_lg.width * _lh / _lg.height), _lh), Image.LANCZOS)
+        img.alpha_composite(_lg, (56, 18))
+        d = ImageDraw.Draw(img)
+    except Exception:
+        draw_tracked(d, 60, 92, cfg["series"], font(ANTON, 56), WHITE, 7)
     draw_tracked(d, 62, 128, "40TH ANNIVERSARY COUNTDOWN", font(SEMI, 25), BLUE, 3.2)
     badge(img, W - 56 - 180, 40, 180)
     d = ImageDraw.Draw(img)
